@@ -1,0 +1,18 @@
+[Unit]
+Description=NetSentinel Incident Automation Engine
+After=network-online.target nginx.service zabbix-server.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=nocadmin
+Group=nocadmin
+WorkingDirectory=/opt/netsentinel/automation
+ExecStart=/opt/netsentinel/automation/.venv/bin/python -u /opt/netsentinel/automation/scripts/automation_engine.py
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+TimeoutStartSec=120
+StandardOutput=journal
+StandardError=journal

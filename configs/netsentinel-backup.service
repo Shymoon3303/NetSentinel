@@ -1,0 +1,11 @@
+[Unit]
+Description=NetSentinel Automated Backup Service
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/bin/bash /opt/netsentinel/backup/backup.sh
+UMask=0077
+Nice=10
+TimeoutStartSec=30min

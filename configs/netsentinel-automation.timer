@@ -1,0 +1,12 @@
+[Unit]
+Description=Run NetSentinel Automation Every 30 Seconds
+
+[Timer]
+OnBootSec=60s
+OnActiveSec=5s
+OnUnitInactiveSec=30s
+AccuracySec=1s
+Unit=netsentinel-automation.service
+
+[Install]
+WantedBy=timers.target

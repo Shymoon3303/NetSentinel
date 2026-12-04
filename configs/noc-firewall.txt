@@ -1,0 +1,11 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+192.168.56.40 22/tcp on enp0s8 ALLOW IN    192.168.56.1              
+192.168.56.40 8080/tcp on enp0s8 ALLOW IN    192.168.56.1              
+192.168.56.40 3000/tcp on enp0s8 ALLOW IN    192.168.56.1              
+

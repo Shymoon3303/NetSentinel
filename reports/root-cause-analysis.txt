@@ -1,0 +1,16 @@
+============================================================
+NETSENTINEL - ROOT CAUSE ANALYSIS REPORT
+============================================================
+Generated: 2026-12-04T22:12:14.200539+06:00
+Correlated incidents: 1
+------------------------------------------------------------
+[CORRELATION DETECTED]
+Host: ctg-pbx-01
+Primary ticket: NS-000012
+Probable root cause: Probable network connectivity failure
+Status: RESOLVED
+Related symptoms:
+  NS-000010 | SSH Service Down on CTG PBX | Overlap: 120 seconds
+Evidence: Same host and overlapping failures
+Recommendation: Investigate network interface, routing, firewall and host availability.
+============================================================

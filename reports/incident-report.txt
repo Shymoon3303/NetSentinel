@@ -1,0 +1,223 @@
+=======================================================
+NETSENTINEL - NOC INCIDENT REPORT
+=======================================================
+Generated: 2026-12-04T22:19:34.228979+06:00
+
+INCIDENT SUMMARY
+-------------------------------------------------------
+Total incidents    : 22
+Open incidents     : 0
+Resolved incidents : 22
+MTTR               : 1h 32m 23s
+
+SEVERITY DISTRIBUTION
+-------------------------------------------------------
+AVERAGE: 5
+HIGH: 8
+WARNING: 9
+
+HOST-WISE INCIDENTS
+-------------------------------------------------------
+Zabbix server: 3
+ctg-pbx-01: 19
+
+DETAILED INCIDENT HISTORY
+-------------------------------------------------------
+Ticket: NS-000012
+Host: ctg-pbx-01
+Problem: Linux: Unavailable by ICMP ping
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 22:05:34
+Resolved: 2026-12-04 22:07:34
+Duration: 0h 2m 0s
+-------------------------------------------------------
+Ticket: NS-000010
+Host: ctg-pbx-01
+Problem: SSH Service Down on CTG PBX
+Severity: AVERAGE
+Status: RESOLVED
+Detected: 2026-12-04 22:04:49
+Resolved: 2026-12-04 22:07:46
+Duration: 0h 2m 57s
+-------------------------------------------------------
+Ticket: NS-000006
+Host: ctg-pbx-01
+Problem: Asterisk Process Down on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 21:30:19
+Resolved: 2026-12-04 21:32:19
+Duration: 0h 2m 0s
+-------------------------------------------------------
+Ticket: NS-000003
+Host: ctg-pbx-01
+Problem: Asterisk Process Down on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 21:26:49
+Resolved: 2026-12-04 21:28:19
+Duration: 0h 1m 30s
+-------------------------------------------------------
+Ticket: NS-000037
+Host: ctg-pbx-01
+Problem: Asterisk Process Down on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 20:39:19
+Resolved: 2026-12-04 20:50:49
+Duration: 0h 11m 30s
+-------------------------------------------------------
+Ticket: NS-000036
+Host: ctg-pbx-01
+Problem: Asterisk Process Down on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 20:33:19
+Resolved: 2026-12-04 20:33:52
+Duration: 0h 0m 33s
+-------------------------------------------------------
+Ticket: NS-000035
+Host: ctg-pbx-01
+Problem: Asterisk Process Down on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 20:16:19
+Resolved: 2026-12-04 20:26:19
+Duration: 0h 10m 0s
+-------------------------------------------------------
+Ticket: NS-000033
+Host: ctg-pbx-01
+Problem: Linux: ctg-pbx-01 has been restarted (uptime < 10m)
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 18:10:53
+Resolved: 2026-12-04 18:20:37
+Duration: 0h 9m 44s
+-------------------------------------------------------
+Ticket: NS-000034
+Host: ctg-pbx-01
+Problem: Linux: Load average is too high (per CPU load over 1.5 for 5m)
+Severity: AVERAGE
+Status: RESOLVED
+Detected: 2026-12-04 18:10:53
+Resolved: 2026-12-04 18:12:19
+Duration: 0h 1m 26s
+-------------------------------------------------------
+Ticket: NS-000032
+Host: ctg-pbx-01
+Problem: SSH Service Down on CTG PBX
+Severity: AVERAGE
+Status: RESOLVED
+Detected: 2026-12-04 18:10:17
+Resolved: 2026-12-04 18:10:46
+Duration: 0h 0m 29s
+-------------------------------------------------------
+Ticket: NS-000022
+Host: Zabbix server
+Problem: Linux: Zabbix server has been restarted (uptime < 10m)
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 18:10:00
+Resolved: 2026-12-04 18:20:00
+Duration: 0h 10m 0s
+-------------------------------------------------------
+Ticket: NS-000001
+Host: ctg-pbx-01
+Problem: SIP Extension 2002 Unregistered
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 12:28:00
+Resolved: 2026-12-04 21:20:01
+Duration: 8h 52m 1s
+-------------------------------------------------------
+Ticket: NS-000030
+Host: ctg-pbx-01
+Problem: SIP Extension 2001 Unregistered
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 12:27:59
+Resolved: 2026-12-04 19:05:59
+Duration: 6h 38m 0s
+-------------------------------------------------------
+Ticket: NS-000029
+Host: ctg-pbx-01
+Problem: All SIP Extensions Unregistered on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 12:27:57
+Resolved: 2026-12-04 19:05:58
+Duration: 6h 38m 1s
+-------------------------------------------------------
+Ticket: NS-000028
+Host: ctg-pbx-01
+Problem: Linux: Load average is too high (per CPU load over 1.5 for 5m)
+Severity: AVERAGE
+Status: RESOLVED
+Detected: 2026-12-04 12:25:19
+Resolved: 2026-12-04 12:29:19
+Duration: 0h 4m 0s
+-------------------------------------------------------
+Ticket: NS-000021
+Host: Zabbix server
+Problem: Linux: Number of installed packages has been changed
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 11:43:56
+Resolved: 2026-12-04 18:43:55
+Duration: 6h 59m 59s
+-------------------------------------------------------
+Ticket: NS-000027
+Host: ctg-pbx-01
+Problem: SIP Extension 2002 Unregistered
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 11:08:30
+Resolved: 2026-12-04 12:17:00
+Duration: 1h 8m 30s
+-------------------------------------------------------
+Ticket: NS-000026
+Host: ctg-pbx-01
+Problem: All SIP Extensions Unregistered on CTG PBX
+Severity: HIGH
+Status: RESOLVED
+Detected: 2026-12-04 11:07:57
+Resolved: 2026-12-04 12:16:58
+Duration: 1h 9m 1s
+-------------------------------------------------------
+Ticket: NS-000024
+Host: ctg-pbx-01
+Problem: Linux: Load average is too high (per CPU load over 1.5 for 5m)
+Severity: AVERAGE
+Status: RESOLVED
+Detected: 2026-12-04 11:07:34
+Resolved: 2026-12-04 11:09:19
+Duration: 0h 1m 45s
+-------------------------------------------------------
+Ticket: NS-000025
+Host: ctg-pbx-01
+Problem: Linux: ctg-pbx-01 has been restarted (uptime < 10m)
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 11:07:34
+Resolved: 2026-12-04 11:17:07
+Duration: 0h 9m 33s
+-------------------------------------------------------
+Ticket: NS-000023
+Host: ctg-pbx-01
+Problem: SIP Extension 2001 Unregistered
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 11:07:29
+Resolved: 2026-12-04 12:17:00
+Duration: 1h 9m 31s
+-------------------------------------------------------
+Ticket: NS-000020
+Host: Zabbix server
+Problem: Linux: Zabbix server has been restarted (uptime < 10m)
+Severity: WARNING
+Status: RESOLVED
+Detected: 2026-12-04 11:06:31
+Resolved: 2026-12-04 11:16:30
+Duration: 0h 9m 59s
+-------------------------------------------------------

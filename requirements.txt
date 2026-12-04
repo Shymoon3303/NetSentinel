@@ -1,0 +1,5 @@
+# NetSentinel - Python Automation Engine V3
+# Python 3.9 or newer required for zoneinfo.
+# All imported Python modules belong to the standard library.
+# No mandatory third-party Python packages.
+# System timezone data is required on Linux.

@@ -1,0 +1,68 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+api_token
+*credentials*
+*secrets*
+*.psk
+*.key
+*.pem
+netsentinel_ed25519
+id_ed25519
+id_rsa
+
+# Databases and backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.enc
+*.tar.gz
+*.zip
+backups/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Runtime files
+*.log
+logs/
+data/
+history_checkpoint
+*.bak
+*.tmp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Additional security exclusions
+*.pfx
+*.p12
+*.crt
+*.secret
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.tgz
+*.7z
+*.rar
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+*.pyo
